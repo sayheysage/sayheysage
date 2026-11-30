@@ -6,7 +6,7 @@ I enjoy exploring AI-powered tools and sharing useful digital creativity resourc
 
 ## Featured Platform
 
-### [Wisaven](https://wisaven.com)
+### [Wisaven](https://wisaven.com/?utm_source=github&utm_medium=referral)
 
 Wisaven is an AI-powered platform for creating and working with digital content.
 
@@ -22,7 +22,7 @@ Explore a range of AI-powered tools for:
 
 Practical AI tools for e-commerce sellers, small businesses, and content creators. Explore ways to create product images, marketing visuals, videos, and other digital content with AI.
 
-Visit: [https://wisaven.com](https://wisaven.com)
+Visit: [https://wisaven.com](https://wisaven.com/?utm_source=github&utm_medium=referral)
 
 ---
 
