@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hello, I'm Hey Sage 👋
 
-<!--
-**sayheysage/sayheysage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I enjoy exploring AI-powered tools and sharing useful digital creativity resources.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Platform
+
+### [Wisaven](https://wisaven.com)
+
+Wisaven is an AI-powered platform for creating and working with digital content.
+
+Explore a range of AI-powered tools for:
+
+- AI Chat
+- Image generation and editing
+- Video creation
+- Document creation
+- Presentations
+- Music and audio
+- AI-powered productivity tools
+
+Visit: [https://wisaven.com](https://wisaven.com)
+
+---
+
+*Exploring AI tools and sharing practical ways to use them.*
